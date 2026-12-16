@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Town</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/favicon.png">
+</head>
+<body id="haut">
+
+    <!-- Haut de page et menu de navigation -->
+    <header>
+        <nav>
+            <ul>
+                <li class="menuhome"><a href="index.html">Home</a></li>
+                <li><a href="cv.html">My CV</a></li>
+                <li><a href="interests.html">My Interests</a></li>
+                <li><a href="books-films.html">Books &amp; Films</a></li>
+                <li class="pageact"><a href="town.html">My Town</a></li>
+                <li><a href="iut.html">My IUT</a></li>
+            </ul>
+        </nav>
+        <h1>My Town</h1>
+    </header>
+
+    <!-- Contenu principal -->
+    <main>
+        <section class="marge2">
+            <h2>Presentation of my Town (Audio)</h2>
+            <p>[Write 1 sentence in English to introduce your audio recording.]</p>
+
+            <!-- Fichier audio en MP3 (2 minutes max) -->
+            <audio controls>
+                <source src="media/my-town.mp3" type="audio/mpeg">
+                Your browser does not support the HTML5 audio tag.
+            </audio>
+        </section>
+
+        <section class="marge2">
+            <h2>Click on the 4 points to discover my town</h2>
+            <p>Click on the 4 zones on the map below to open Google Maps:</p>
+
+            <!-- Image cliquable avec 4 zones -->
+            <map name="maptown">
+                <area shape="circle" coords="150,150,25" href="https://www.google.com/maps" target="_blank" alt="Place 1">
+                <area shape="circle" coords="300,200,25" href="https://www.google.com/maps" target="_blank" alt="Place 2">
+                <area shape="circle" coords="450,140,25" href="https://www.google.com/maps" target="_blank" alt="Place 3">
+                <area shape="circle" coords="500,300,25" href="https://www.google.com/maps" target="_blank" alt="Place 4">
+            </map>
+
+            <img src="image/carte-ville.png" usemap="#maptown" alt="Map of my town" class="img-carte">
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>SAE 14 - BUT R&amp;T 1st Year - [First Name Last Name] | <a href="#haut">Back to top</a></p>
+    </footer>
+
+</body>
+</html>
