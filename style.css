@@ -1,307 +1,234 @@
-/* =====================================================
-   Feuille de style principale - SAE 14 (HTML5 / CSS3)
-   ===================================================== */
-
+/* Style general  */
 body {
-    background-color: #ced4da;
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
-    padding: 0;
-    color: #222222;
-    line-height: 1.6;
+  font-family: Verdana, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #222222;
+  background-color: #f6dce7;
+  margin: 0;
+  padding: 0;
+}
+
+/* En-tete de chaque page */
+header {
+  background-color: #ffffff;
+  border-bottom: 4px solid #d94f86;
+  padding: 20px;
+  text-align: center;
 }
 
 header h1 {
-    color: #1d3557;
-    text-transform: uppercase;
-    font-size: 2.2em;
-    text-align: center;
-    margin: 25px 0;
+  margin: 18px 0 8px 0;
+  font-size: 1.75rem;
+  text-transform: uppercase;
+  color: #222222;
+  letter-spacing: 1px;
 }
 
+/*Menu de navigation en haut */
+#menu {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+#menu li {
+  display: inline-block;
+  margin: 6px;
+}
+
+#menu a {
+  display: inline-block;
+  padding: 11px 20px;
+  font-size: 1.05rem;
+  background-color: #fceaf2;
+  color: #222222;
+  text-decoration: none;
+  font-weight: bold;
+  border: 3px solid #d94f86;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+#menu a:hover {
+  background-color: #d94f86;
+  color: #ffffff;
+}
+
+#menu a:active {
+  background-color: #b53568;
+  color: #ffffff;
+}
+
+#menu a:focus {
+  outline: 2px solid #9e2a58;
+}
+
+/* Bouton de la page active*/
+#menu a.actif {
+  background-color: #d94f86;
+  color: #ffffff;
+}
+
+/* Petit sous-menu d'ancres internes sur page CV */
+.sous-menu {
+  margin-top: 12px;
+  font-size: 1rem;
+}
+
+/*Conteneur principal centre*/
+main {
+  width: 84%;
+  max-width: 1180px;
+  margin: 25px auto;
+  padding: 25px 30px;
+  background-color: #ffffff;
+  border: 2px solid #d94f86;
+  box-shadow: 5px 5px 0px #e889ae;
+}
+
+/*Espace sous chaque section */
+section {
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+}
+
+/* Ligne en pointilles */
+.separateur-livre {
+  border-bottom: 2px dashed #e889ae;
+}
+
+/* Titres avec trait rose a gauche  */
+h2 {
+  color: #222222;
+  border-left: 5px solid #d94f86;
+  padding-left: 10px;
+  margin-top: 0;
+  text-align: left;
+}
+
+h3 {
+  color: #b53568;
+  margin-bottom: 6px;
+}
+
+a {
+  color: #b53568;
+  font-weight: bold;
+}
+
+a:hover {
+  color: #871f49;
+}
+
+
+
+/*Cartes cliquables de la page d'accueil*/
+.accueil-intro p {
+  margin: 10px auto;
+}
+
+.cartes-accueil {
+  list-style-type: none;
+  margin: 15px 0 0 0;
+  padding: 0;
+  display: flex;
+  gap: 15px;
+}
+
+.cartes-accueil li {
+  width: 32%;
+}
+
+.cartes-accueil a {
+  display: block;
+  padding: 16px;
+  background-color: #fceaf2;
+  color: #222222;
+  text-decoration: none;
+  font-weight: normal;
+  border: 2px solid #d94f86;
+  border-top: 6px solid #d94f86;
+  box-shadow: 3px 3px 0px #e889ae;
+  transition: background-color 0.3s ease;
+}
+
+.cartes-accueil a:hover {
+  background-color: #f6cde0;
+}
+
+.cartes-accueil strong {
+  display: block;
+  font-size: 1.1rem;
+  color: #b53568;
+}
+
+/*Mise en page 2 colonnes avec flexboxe */
+.bloc {
+  display: flex;
+  gap: 25px;
+}
+
+/*Les Colonnes du CV*/
+.cv-gauche {
+  width: 30%;
+  padding: 10px 20px 10px 10px;
+}
+
+.cv-droite {
+  width: 65%;
+  padding: 10px 15px;
+}
+
+/*Texte et definitioons du CV */
+dl dt {
+  font-weight: bold;
+  color: #222222;
+  margin-top: 10px;
+}
+
+dl dd {
+  margin-left: 10px;
+  padding-left: 10px;
+  border-left: 3px solid #d94f86;
+  margin-bottom: 10px;
+}
+
+/*Images, medias et petit encadre */
+.centre {
+  text-align: center;
+}
+
+.img-bordure {
+  border: 3px solid #d94f86;
+}
+
+/* Cartes des 4 lieux d'Orly avec photo flottante  */
+.lieu-carte {
+  background-color: #fceaf2;
+  border: 2px solid #e889ae;
+  border-left: 5px solid #d94f86;
+  padding: 10px 15px;
+  margin: 12px 0;
+  height: 180px;
+}
+
+.img-lieu {
+  float: left;
+  margin-right: 18px;
+}
+
+iframe {
+  border: 3px solid #d94f86;
+}
+
+/*Pied de page avec trait rose en haut */
 footer {
-    text-align: center;
-    padding: 20px;
-    margin-top: 40px;
-    background-color: #1d3557;
-    color: #ffffff;
-    font-size: 0.95em;
-}
-
-footer a {
-    color: #a8dadc;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-footer a:hover {
-    text-decoration: underline;
-}
-
-/* ------------------- Menu de navigation ------------------- */
-nav {
-    margin: 15px auto;
-    width: 95%;
-}
-
-nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    width: 100%;
-}
-
-nav li {
-    flex: 1 1 140px;
-    border: 2px solid #1d3557;
-    background-color: #457b9d;
-    transition: transform 0.2s ease, background-color 0.2s ease;
-}
-
-nav li a {
-    text-decoration: none;
-    color: #ffffff;
-    font-size: 1.15em;
-    font-weight: bold;
-    padding: 16px 12px;
-    display: block;
-    text-align: center;
-}
-
-nav li:hover {
-    transform: translateY(-4px);
-    background-color: #1d3557;
-}
-
-.menuhome {
-    flex-grow: 0;
-    min-width: 100px;
-}
-
-.pageact {
-    background-color: #1d3557;
-}
-
-/* ------------------- Page d'accueil (index.html) ------------------- */
-.grandconteneur {
-    width: 90%;
-    max-width: 1100px;
-    margin: 30px auto;
-    padding: 25px;
-    background-color: #f4f4f9;
-    border-radius: 20px;
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-    box-sizing: border-box;
-}
-
-.entete-accueil {
-    text-align: center;
-    padding: 20px 10px 30px;
-}
-
-.entete-accueil h1 {
-    text-decoration: underline;
-    margin-bottom: 10px;
-}
-
-.entete-accueil p {
-    font-size: 1.1em;
-    color: #495057;
-    margin: 0;
-}
-
-.conteneurcase {
-    margin: 10px auto;
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-}
-
-.case {
-    background-color: #e2eafc;
-    border: 2px solid #adb5bd;
-    border-radius: 20px;
-    text-decoration: none;
-    color: #222222;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    min-height: 230px;
-    padding: 15px;
-    box-sizing: border-box;
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.case:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 8px 16px rgba(29, 53, 87, 0.25);
-    border-color: #1d3557;
-}
-
-.caseimage {
-    display: block;
-    background-position: center;
-    background-size: contain;
-    background-repeat: no-repeat;
-    height: 140px;
-    margin-bottom: 10px;
-}
-
-.casetexte {
-    display: block;
-    text-align: center;
-    font-size: 1.5em;
-    font-weight: bold;
-    color: #1d3557;
-}
-
-/* Images des cartes de l'accueil */
-.caseimage1 { background-image: url('image/cv.png'); }
-.caseimage2 { background-image: url('image/interet.png'); }
-.caseimage3 { background-image: url('image/livre-film.png'); }
-.caseimage4 { background-image: url('image/ville.png'); }
-.caseimage5 { background-image: url('image/iut.png'); }
-
-/* ------------------- Page CV (cv.html) ------------------- */
-.marge1 {
-    width: 85%;
-    max-width: 1050px;
-    margin: 40px auto;
-    background-color: #e9ecef;
-    padding: 30px;
-    border-radius: 15px;
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-    box-sizing: border-box;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-.cv-entete {
-    width: 100%;
-    text-align: center;
-}
-
-.cv-entete img {
-    border-radius: 50%;
-    display: block;
-    margin: 0 auto 10px;
-    border: 3px solid #1d3557;
-}
-
-.cv-entete h2 {
-    margin: 5px 0;
-    font-size: 1.8em;
-    color: #1d3557;
-}
-
-.marge1 hr {
-    width: 100%;
-    border: none;
-    border-top: 1px solid #adb5bd;
-    margin: 10px 0;
-}
-
-.cvgauche {
-    flex: 1 1 250px;
-    background-color: #f8f9fa;
-    padding: 20px;
-    border-radius: 10px;
-}
-
-.cvdroite {
-    flex: 2 1 450px;
-    background-color: #ffffff;
-    padding: 20px;
-    border-radius: 10px;
-}
-
-.cvgauche h2,
-.cvdroite h2 {
-    text-decoration: underline;
-    color: #1d3557;
-    font-size: 1.3em;
-    margin-top: 0;
-    margin-bottom: 15px;
-}
-
-.cvgauche li,
-.cvdroite li {
-    margin-bottom: 12px;
-}
-
-/* ------------------- Autres pages (Interests, Books/Films, Town, IUT) ------------------- */
-.marge2 {
-    width: 85%;
-    max-width: 950px;
-    margin: 40px auto;
-    border: 2px solid #adb5bd;
-    border-radius: 15px;
-    background-color: #e9ecef;
-    padding: 30px;
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
-    box-sizing: border-box;
-    text-align: center;
-}
-
-.marge2 h2 {
-    font-size: 1.6em;
-    color: #1d3557;
-    margin-top: 0;
-    margin-bottom: 15px;
-}
-
-.marge2 p {
-    font-size: 1.1em;
-    text-align: left;
-    max-width: 780px;
-    margin: 15px auto;
-}
-
-.img-illustration {
-    max-width: 220px;
-    height: auto;
-    display: block;
-    margin: 15px auto;
-    border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-}
-
-.img-carte {
-    max-width: 100%;
-    height: auto;
-    display: block;
-    margin: 15px auto;
-    border: 2px solid #1d3557;
-    border-radius: 10px;
-}
-
-video,
-audio {
-    max-width: 100%;
-    margin: 15px auto;
-    display: block;
-}
-
-.video-youtube {
-    width: 100%;
-    max-width: 640px;
-    height: 360px;
-    border: 0;
-    margin: 15px auto;
-    display: block;
-}
-
-/* ------------------- Adaptation ecran mobile / tablette ------------------- */
-@media (max-width: 800px) {
-    .conteneurcase {
-        grid-template-columns: 1fr;
-    }
-
-    .video-youtube {
-        height: 240px;
-    }
+  background-color: #ffffff;
+  border-top: 4px solid #d94f86;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  font-size: 0.95rem;
+  color: #333333;
 }
