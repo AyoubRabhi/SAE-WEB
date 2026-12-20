@@ -1,106 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My CV</title>
+  <head>
+    <meta charset="utf-8">
+    <title>My CV - Ayoub Rabhi</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="image/favicon.png">
-</head>
-<body id="haut">
+  </head>
+  <body id="top">
 
-    <!-- Haut de page et menu de navigation -->
+    <!-- Menu commun a toutes les pages -->
     <header>
-        <nav>
-            <ul>
-                <li class="menuhome"><a href="index.html">Home</a></li>
-                <li class="pageact"><a href="cv.html">My CV</a></li>
-                <li><a href="interests.html">My Interests</a></li>
-                <li><a href="books-films.html">Books &amp; Films</a></li>
-                <li><a href="town.html">My Town</a></li>
-                <li><a href="iut.html">My IUT</a></li>
-            </ul>
-        </nav>
-        <h1>My CV</h1>
+      <nav>
+        <ul id="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cv.html" class="actif">My CV</a></li>
+          <li><a href="interests.html">My Interests</a></li>
+          <li><a href="books-films.html">Books &amp; Films</a></li>
+          <li><a href="town.html">My Town</a></li>
+          <li><a href="iut.html">My IUT</a></li>
+        </ul>
+      </nav>
+      <h1>My CV - Ayoub Rabhi</h1>
+
+      <!-- Liens d'ancres vers les rubriques du CV -->
+      <nav class="sous-menu">
+        <strong>Quick access:</strong>
+        <a href="#profile">About Me</a> |
+        <a href="#education">Education</a> |
+        <a href="#skills">Skills</a> |
+        <a href="#projects">Projects</a> |
+        <a href="#experience">Experience</a>
+      </nav>
     </header>
 
-    <!-- Contenu principal -->
-    <main class="marge1">
-        <header class="cv-entete">
-            <img src="image/photocv.png" height="110" width="110" alt="Profile photo">
-            <h2>[First Name Last Name]</h2>
-            <p>Student in 1st year of BUT Networks and Telecommunications</p>
-        </header>
+    <!-- Mise en page du CV en 2 colonnes avec Flexbox -->
+    <main class="bloc">
 
-        <hr>
+      <!-- Colonne de gauche -->
+      <section class="cv-gauche">
+        <h2>Personal Info</h2>
+        <p class="centre"><img src="images/ayoub.jpg" alt="Portrait of Ayoub Rabhi" width="180" height="240" class="img-bordure"></p>
 
-        <!-- Colonne de gauche du CV -->
-        <section class="cvgauche">
-            <h2>Contact details</h2>
-            <ul>
-                <li>Phone: [06 XX XX XX XX]</li>
-                <li>Email: [your.email@gmail.com]</li>
-                <li>Address: [Your City (Postal Code)]</li>
-                <li>Date of birth: [DD/MM/YYYY]</li>
-            </ul>
-
-            <hr>
-
-            <h2>Qualities</h2>
-            <p>[Write 4 or 5 qualities in English: Motivated, serious, autonomous, dynamic...]</p>
-
-            <hr>
-
-            <h2>Interests</h2>
-            <ul>
-                <li>[Sport 1]</li>
-                <li>[Sport 2]</li>
-                <li>[Other hobby]</li>
-            </ul>
-
-            <hr>
-
-            <h2>Languages</h2>
-            <ul>
-                <li>French (Native)</li>
-                <li>English ([Level, e.g. B1])</li>
-                <li>[Other language]</li>
-            </ul>
+        <section id="contact">
+          <h3>Contact Details</h3>
+          <address>
+            <p><strong>Phone:</strong> 06 29 47 26 06</p>
+            <p><strong>Email:</strong> ayoub.rabhi103@gmail.com</p>
+            <p><strong>City:</strong> Orly, Val-de-Marne (94)</p>
+            <p><strong>Driving Licence:</strong> Category B</p>
+          </address>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/ayoub-rabhi13" target="_blank" rel="noopener">LinkedIn Profile</a></li>
+            <li><a href="https://www.root-me.org/ayoub_08" target="_blank" rel="noopener">Root-Me Profile</a></li>
+          </ul>
         </section>
 
-        <!-- Colonne de droite du CV -->
-        <section class="cvdroite">
-            <h2>Education</h2>
-            <ul>
-                <li><strong>2026 - 2027:</strong> First year of BUT Networks and Telecommunications - IUT of Velizy</li>
-                <li><strong>2026:</strong> General Baccalaureate ([Your specialties]) - [High School Name, City]</li>
-                <li><strong>2023:</strong> Brevet des colleges - [Middle School Name]</li>
-            </ul>
-
-            <hr>
-
-            <h2>Skills</h2>
-            <ul>
-                <li><strong>Networking:</strong> Ethernet (VLAN), TCP/IP, IP addressing, static routing, Cisco Packet Tracer</li>
-                <li><strong>Systems:</strong> Windows and Linux administration (Debian, Ubuntu), Bash commands</li>
-                <li><strong>Programming:</strong> C language, Python basics, HTML5 and CSS3</li>
-                <li><strong>Telecommunications:</strong> Signals analysis, VoIP basics, electrical circuits</li>
-            </ul>
-
-            <hr>
-
-            <h2>Work Experience</h2>
-            <ul>
-                <li><strong>[Date / Year]:</strong> [Job or internship title] - [Company or club name, City]</li>
-                <li><strong>[Date / Year]:</strong> [Seasonal job or volunteer experience] - [Place, City]</li>
-            </ul>
+        <section id="languages">
+          <h3>Languages</h3>
+          <ul>
+            <li><strong>French:</strong> Native</li>
+            <li><strong>English:</strong> B1 level</li>
+          </ul>
         </section>
+
+        <section id="soft-skills">
+          <h3>Soft Skills</h3>
+          <ul>
+            <li>Autonomy &amp; responsibility</li>
+            <li>Rigor &amp; decision-making under pressure</li>
+            <li>Teamwork</li>
+          </ul>
+        </section>
+
+        <section id="cv-interests">
+          <h3>Interests</h3>
+          <ul>
+            <li><strong>Basketball &amp; Refereeing:</strong> Competitive player and official departmental referee</li>
+            <li><strong>Cybersecurity:</strong> Cyber / CTF challenges</li>
+          </ul>
+        </section>
+      </section>
+
+      <!-- Colonne de droite profil -->
+      <section class="cv-droite">
+        <h2>Profile &amp; Background</h2>
+
+        <section id="profile">
+          <h3>About Me</h3>
+          <p>First-year student in <strong>BUT Networks &amp; Telecommunications</strong> (Cybersecurity track), looking for a 24-month apprenticeship starting September 2027 (1 week in company / 1 week at the IUT). Daily Linux user (Debian / Kali).</p>
+        </section>
+
+        <section id="education">
+          <h3>Educational Background</h3>
+          <dl>
+            <dt>2026 - 2029 : BUT Networks &amp; Telecommunications (Cybersecurity track)</dt>
+            <dd>IUT de Vélizy, UVSQ / Paris-Saclay, Vélizy-Villacoublay (78).</dd>
+            <dt>June 2026 : General Baccalaureate (With Honours)</dt>
+            <dd>Mathematics &amp; Engineering Sciences (SI), Lycée Guillaume Apollinaire, Thiais (94).</dd>
+          </dl>
+        </section>
+
+        <section id="skills">
+          <h3>Technical Skills</h3>
+          <ul>
+            <li><strong>Networking:</strong> Ethernet, VLAN, TCP/IP, IPv4, Cisco routing, NAT.</li>
+            <li><strong>Network Services:</strong> DNS, DHCP, SSH, Linux servers (Netplan), Bash scripts.</li>
+            <li><strong>Systems:</strong> Windows (WSL) and Linux (Debian, Ubuntu, Kali), VirtualBox.</li>
+            <li><strong>Programming &amp; Web:</strong> C, Python, Bash, HTML5, CSS3.</li>
+            <li><strong>Telecoms &amp; Cybersecurity:</strong> VoIP (Asterisk), Wireshark, Nmap, Hashcat, CyberChef.</li>
+          </ul>
+        </section>
+
+        <section id="projects">
+          <h3>First-Year BUT Projects</h3>
+          <ul>
+            <li><strong>Enterprise Network &amp; VoIP:</strong> VLANs, Cisco routing, DHCP/DNS/SSH and Asterisk VoIP server on Ubuntu.</li>
+            <li><strong>Cybersecurity &amp; Traffic Analysis:</strong> Capture and analysis of unsecured traffic with Python (Scapy), Wireshark and Hashcat.</li>
+            <li><strong>Web &amp; C Development:</strong> Personal website in English (HTML5 / CSS3) and modular C tool on Linux.</li>
+          </ul>
+        </section>
+
+        <section id="experience">
+          <h3>Work &amp; Volunteer Experience</h3>
+          <dl>
+            <dt>Airbnb Rental Co-Manager (Orly, Since 2025)</dt>
+            <dd>Renovation and management of two studios near Paris-Orly Airport: bookings, logistics and welcoming international guests in English.</dd>
+            <dt>Volunteer Basketball Coach (Orly, Since 2024)</dt>
+            <dd>Leading training sessions at the Orly basketball club (leadership, communication and teamwork).</dd>
+          </dl>
+        </section>
+      </section>
+
     </main>
 
-    <!-- Pied de page -->
+    <!-- Pied de page avec lien de retour en haut -->
     <footer>
-        <p>SAE 14 - BUT R&amp;T 1st Year - [First Name Last Name] | <a href="#haut">Back to top</a></p>
+      <p>Ayoub Rabhi <a href="#top">Back to top</a></p>
     </footer>
 
-</body>
+  </body>
 </html>
+
