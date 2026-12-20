@@ -1,52 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Page</title>
+  <head>
+    <meta charset="utf-8">
+    <title>Home - Ayoub Rabhi</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="image/favicon.png">
-</head>
-<body>
+  </head>
+  <body id="top">
 
-    <main class="grandconteneur">
-        <header class="entete-accueil">
-            <h1>[First Name Last Name]'s Website</h1>
-            <p>First-year student in BUT Networks &amp; Telecommunications - IUT of Velizy</p>
-        </header>
+    <!-- Menu commun a toutes les pages -->
+    <header>
+      <nav>
+        <ul id="menu">
+          <li><a href="index.html" class="actif">Home</a></li>
+          <li><a href="cv.html">My CV</a></li>
+          <li><a href="interests.html">My Interests</a></li>
+          <li><a href="books-films.html">Books &amp; Films</a></li>
+          <li><a href="town.html">My Town</a></li>
+          <li><a href="iut.html">My IUT</a></li>
+        </ul>
+      </nav>
+      <h1>Ayoub Rabhi — Personal Website</h1>
+    </header>
 
-        <!-- Grille des 5 pages du site -->
-        <nav class="conteneurcase">
-            <a href="cv.html" class="case">
-                <span class="caseimage caseimage1"></span>
-                <span class="casetexte">My CV</span>
-            </a>
+   
+    <main>
+      <!-- Presentation rapide sans photo -->
+      <section class="accueil-intro">
+        <h2>Welcome!</h2>
+        <p>Hi! I'm <strong>Ayoub Rabhi</strong> a first-year student in <strong>BUT Networks &amp; Telecommunications</strong> (Cybersecurity track) at the IUT de Vélizy (UVSQ / Paris-Saclay).</p>
+      </section>
 
-            <a href="interests.html" class="case">
-                <span class="caseimage caseimage2"></span>
-                <span class="casetexte">My Interests</span>
-            </a>
-
-            <a href="books-films.html" class="case">
-                <span class="caseimage caseimage3"></span>
-                <span class="casetexte">Books &amp; Films</span>
-            </a>
-
-            <a href="town.html" class="case">
-                <span class="caseimage caseimage4"></span>
-                <span class="casetexte">My Town</span>
-            </a>
-
-            <a href="iut.html" class="case">
-                <span class="caseimage caseimage5"></span>
-                <span class="casetexte">My IUT</span>
-            </a>
-        </nav>
+      <!-- Cases cliquables vers les 5 page du site -->
+      <section>
+        <h2>Explore My Website</h2>
+        <ul class="cartes-accueil">
+          <li><a href="cv.html"><strong>My CV</strong></a></li>
+          <li><a href="interests.html"><strong>My Interests</strong></a></li>
+          <li><a href="books-films.html"><strong>Books &amp; Films</strong></a></li>
+        </ul>
+        <ul class="cartes-accueil">
+          <li><a href="town.html"><strong>My Town (Orly)</strong></a></li>
+          <li><a href="iut.html"><strong>My IUT</strong></a></li>
+        </ul>
+      </section>
     </main>
 
+    <!-- Pied de page avec lien de retour en haut -->
     <footer>
-        <p>SAE 14 - BUT R&amp;T 1st Year - [First Name Last Name]</p>
+      <p>Ayoub Rabhi <a href="#top">Back to top</a></p>
     </footer>
 
-</body>
+  </body>
 </html>
