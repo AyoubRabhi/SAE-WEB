@@ -1,62 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Town</title>
+  <head>
+    <meta charset="utf-8">
+    <title>My Town - Orly - Ayoub Rabhi</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="image/favicon.png">
-</head>
-<body id="haut">
+  </head>
+  <body id="top">
 
-    <!-- Haut de page et menu de navigation -->
+    <!-- Menu commun a toutes les pages -->
     <header>
-        <nav>
-            <ul>
-                <li class="menuhome"><a href="index.html">Home</a></li>
-                <li><a href="cv.html">My CV</a></li>
-                <li><a href="interests.html">My Interests</a></li>
-                <li><a href="books-films.html">Books &amp; Films</a></li>
-                <li class="pageact"><a href="town.html">My Town</a></li>
-                <li><a href="iut.html">My IUT</a></li>
-            </ul>
-        </nav>
-        <h1>My Town</h1>
+      <nav>
+        <ul id="menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="cv.html">My CV</a></li>
+          <li><a href="interests.html">My Interests</a></li>
+          <li><a href="books-films.html">Books &amp; Films</a></li>
+          <li><a href="town.html" class="actif">My Town</a></li>
+          <li><a href="iut.html">My IUT</a></li>
+        </ul>
+      </nav>
+      <h1>My Town: Orly</h1>
     </header>
 
-    <!-- Contenu principal -->
     <main>
-        <section class="marge2">
-            <h2>Presentation of my Town (Audio)</h2>
-            <p>[Write 1 sentence in English to introduce your audio recording.]</p>
 
-            <!-- Fichier audio en MP3 (2 minutes max) -->
-            <audio controls>
-                <source src="media/my-town.mp3" type="audio/mpeg">
-                Your browser does not support the HTML5 audio tag.
-            </audio>
+      <!-- Enregistrement audio Orly -->
+      <section class="centre">
+        <h2>Audio Introduction to Orly </h2>
+        <audio controls>
+          <source src="audio/my_town.m4a" type="audio/mp4">
+        </audio>
+      </section>
+
+      <!-- Image cliquable de la carte d'Orly-->
+      <section class="centre">
+        <h2>Interactive Map of Orly</h2>
+        <img src="images/carte-orly.png" alt="Interactive map of Orly with four clickable points" usemap="#orly-map" width="600" height="600" class="img-bordure">
+        <map name="orly-map">
+          <area shape="circle" coords="120,310,20" href="https://www.google.com/maps/search/Paris-Orly+Airport" target="_blank" rel="noopener" alt="1. Paris-Orly Airport">
+          <area shape="circle" coords="325,185,20" href="https://www.google.com/maps/search/Fitness+Park+Orly+Avenue+des+Martyrs+de+Chateaubriant" target="_blank" rel="noopener" alt="2. Fitness Park Orly">
+          <area shape="circle" coords="300,255,20" href="https://www.google.com/maps/search/Centre+Administratif+7+Avenue+Adrien+Raynal+Orly" target="_blank" rel="noopener" alt="3. Orly Administrative Center (City Hall)">
+          <area shape="circle" coords="368,195,20" href="https://www.google.com/maps/search/Gymnase+Robert+Desnos+Rue+des+Hautes+Bornes+Orly" target="_blank" rel="noopener" alt="4. Gymnase Robert Desnos">
+        </map>
+      </section>
+
+      <section>
+        <h2>Key Places in Orly</h2>
+
+        <section class="lieu-carte">
+          <img src="images/orly-aeroport.jpg" alt="Paris-Orly Airport" width="240" height="160" class="img-bordure img-lieu">
+          <h3>1. Paris-Orly Airport</h3>
+          <p>One of the largest international airports in France connecting Orly to Europe and the rest of the world and linked directly to Paris by Metro Line 14.</p>
+          <p><a href="https://www.google.com/maps/search/Paris-Orly+Airport" target="_blank" rel="noopener">View on Google Maps</a></p>
         </section>
 
-        <section class="marge2">
-            <h2>Click on the 4 points to discover my town</h2>
-            <p>Click on the 4 zones on the map below to open Google Maps:</p>
-
-            <!-- Image cliquable avec 4 zones -->
-            <map name="maptown">
-                <area shape="circle" coords="150,150,25" href="https://www.google.com/maps" target="_blank" alt="Place 1">
-                <area shape="circle" coords="300,200,25" href="https://www.google.com/maps" target="_blank" alt="Place 2">
-                <area shape="circle" coords="450,140,25" href="https://www.google.com/maps" target="_blank" alt="Place 3">
-                <area shape="circle" coords="500,300,25" href="https://www.google.com/maps" target="_blank" alt="Place 4">
-            </map>
-
-            <img src="image/carte-ville.png" usemap="#maptown" alt="Map of my town" class="img-carte">
+        <section class="lieu-carte">
+          <img src="images/orly-fitness.jpg" alt="Fitness Park Orly" width="240" height="160" class="img-bordure img-lieu">
+          <h3>2. Fitness Park Orly</h3>
+          <p>As a very sporty person Fitness Park Orly is one of my favourite places in town. At the gym I don't just train my body, I feed my mindset, building the daily discipline and consistency that I also apply to my degree in Networks &amp; Telecommunications.</p>
+          <p><a href="https://www.google.com/maps/search/Fitness+Park+Orly+Avenue+des+Martyrs+de+Chateaubriant" target="_blank" rel="noopener">View on Google Maps</a></p>
         </section>
+
+        <section class="lieu-carte">
+          <img src="images/orly-mairie.jpg" alt="Orly Administrative Center" width="240" height="160" class="img-bordure img-lieu">
+          <h3>3. Orly Administrative Center (City Hall)</h3>
+          <p>The Administrative Center of Orly (Centre Administratif Municipal) is the main civic hub of the town larger and more modern than the historic town hall, hosting public services and local administration.</p>
+          <p><a href="https://www.google.com/maps/search/Centre+Administratif+7+Avenue+Adrien+Raynal+Orly" target="_blank" rel="noopener">View on Google Maps</a></p>
+        </section>
+
+        <section class="lieu-carte">
+          <img src="images/orly-gymnase.jpg" alt="Gymnase Robert Desnos in Orly" width="240" height="160" class="img-bordure img-lieu">
+          <h3>4. Gymnase Robert Desnos</h3>
+          <p>This is the sports hall in Orly where I play basketball and coach young players as a volunteer. It is an important place for me to share teamwork, leadership and my passion for sport.</p>
+          <p><a href="https://www.google.com/maps/search/Gymnase+Robert+Desnos+Rue+des+Hautes+Bornes+Orly" target="_blank" rel="noopener">View on Google Maps</a></p>
+        </section>
+      </section>
+
     </main>
 
-    <!-- Pied de page -->
+    <!-- Pied de page avec lien de retour en haut -->
     <footer>
-        <p>SAE 14 - BUT R&amp;T 1st Year - [First Name Last Name] | <a href="#haut">Back to top</a></p>
+      <p>Ayoub Rabhi <a href="#top">Back to top</a></p>
     </footer>
 
-</body>
+  </body>
 </html>
